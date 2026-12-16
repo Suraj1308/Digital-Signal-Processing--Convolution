@@ -20,14 +20,14 @@ Step 7: Terminate the program.
 
 ## PROGRAM: 
 ```
-% Pradhagini A [212224050031]
+% Suraj Sharma [212224050052]
 
 clc; % clear screen
 clear all; % clear screen
 close all; % close all figure windows
 
 % input sequence
-% X[n]={6,2, 4,2.6,3,-4} h[n]={4.6,-5,2.3,3.5,-3.1,6}
+% X[n]={2,-1,2.7,2.6,3,6,2,5,-2} h[n]={3,2.5,-4,2.7,-3.5,2,4,1}
 
 a = input("enter the starting x(n)");
 x = input("enter the x(n) sequence");
@@ -61,7 +61,9 @@ title('linear convolution');
 ```
 
 ## OUTPUT:
-<img width="1605" height="955" alt="image" src="https://github.com/user-attachments/assets/f622ec9f-f658-4275-bc66-da9c8937f089" />
+<img width="690" height="622" alt="WhatsApp Image 2026-12-16 at 9 34 24 AM" src="https://github.com/user-attachments/assets/0dda29f0-1a2e-49f1-a63a-f357bbb61ef0" />
+
 
 ## RESULT:
-<img width="1600" height="816" alt="image" src="https://github.com/user-attachments/assets/c36ef5fd-c502-4403-8d63-70ad475f0d67" />
+![Uploading WhatsApp Image 2026-12-16 at 9.35.45 AM.jpeg…]()
+
