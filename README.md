@@ -65,5 +65,7 @@ title('linear convolution');
 
 
 ## RESULT:
-![Uploading WhatsApp Image 2026-12-16 at 9.35.45 AM.jpeg…]()
+<img width="1280" height="717" alt="WhatsApp Image 2026-12-16 at 9 35 45 AM" src="https://github.com/user-attachments/assets/cabec106-58f2-4d4f-9a87-49cb095e3d9b" />
+
+
 
